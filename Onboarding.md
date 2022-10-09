@@ -1,1 +1,1 @@
-Welcome to the deploy-impact-22-openedu-e wiki!
+This page lists initial resources received from the POs and women++.
