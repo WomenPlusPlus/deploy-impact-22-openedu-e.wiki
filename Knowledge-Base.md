@@ -1,6 +1,7 @@
-_This page lists pages/articles/spaces where we all can learn more about a specific subject related to the project goal. _
+_This page lists pages/articles/spaces where we all can learn more about a specific subject related to the project goal._
 
 
-**Websites: **
+
+## **Websites:**
 - Interesting structure of data: https://www.europeana.eu/fr/europeana-classroom 
 - Interesting NLP article about how to measure the semantic similarity between words: https://www.thecrowned.org/the-distributional-hypothesis-semantic-models-in-theory-and-practice
