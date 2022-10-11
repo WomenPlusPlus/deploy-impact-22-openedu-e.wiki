@@ -8,7 +8,6 @@ _This page lists pages/articles/spaces where we all can learn more about a speci
 - ontology: https://www.w3.org/TR/owl-ref/
 
 ## **Open education resources:**
-- teaching tools for university level by the University of Zurich:
-https://teachingtools.uzh.ch/en/home/?tags=digital-tools
+- Teaching tools for university level by the University of Zurich: https://teachingtools.uzh.ch/en/home/?tags=digital-tools
 - British Council Free Online material for teaching the English language: https://www.teachingenglish.org.uk/training
-
+- OER commons website; a public digital library of open educational resources (referenced on openedu): https://www.oercommons.org/
