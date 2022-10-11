@@ -6,3 +6,8 @@ _This page lists pages/articles/spaces where we all can learn more about a speci
 - Interesting structure of data: https://www.europeana.eu/fr/europeana-classroom 
 - Interesting NLP article about how to measure the semantic similarity between words: https://www.thecrowned.org/the-distributional-hypothesis-semantic-models-in-theory-and-practice
 - ontology: https://www.w3.org/TR/owl-ref/
+
+## **Open education resources:**
+- teaching tools for university level by the University of Zurich
+https://teachingtools.uzh.ch/en/home/?tags=digital-tools
+
