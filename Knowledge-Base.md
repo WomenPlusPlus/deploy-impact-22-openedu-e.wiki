@@ -13,3 +13,12 @@ _This page lists pages/articles/spaces where we all can learn more about a speci
 - OER commons website; a public digital library of open educational resources (referenced on openedu): https://www.oercommons.org/
 - Lesson Plans for teachers from Wikipedia Education Collab: https://docs.google.com/document/d/1AD_XCsum0icCFrnOHa6Zucb_ZeMK99cuukT9Zon_ISc/edit
 - Materials from Wikipedia Education Program: https://outreach.wikimedia.org/wiki/Education/Archive/Materials_for_Teaching ; https://outreach.wikimedia.org/wiki/Wikimedia:Starting_an_education_program
+
+
+## **Hints on Openedu solution provided by Chris**
+Here are few hints about the Openedu project dropped here and there by Chris Gwilliams during the "Ask me anything" (AMA) session held on October 10, 2022 at 6pm (https://drive.google.com/drive/folders/1ygc3peXJXUc7YgTCv4_qDQXMbKK6aKKl):
+
+- For a low-key type of solution, consider using an existing framework to organize/call content like a RESTful API: https://swagger.io/specification/
+- To add data/content from external sources to the Openedu resources, consider using scrape frameworks like Scrapy: https://scrapy.org/
+
+Previous links shared (e.g., access to SQL OpenEdu dump): https://histre.com/public/collections/7likaryb/deploy-impact-22/
