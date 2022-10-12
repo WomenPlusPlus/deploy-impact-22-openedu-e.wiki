@@ -5,7 +5,8 @@ _This page lists pages/articles/spaces where we all can learn more about a speci
 ## **Websites:**
 - Interesting structure of data: https://www.europeana.eu/fr/europeana-classroom 
 - Interesting NLP article about how to measure the semantic similarity between words: https://www.thecrowned.org/the-distributional-hypothesis-semantic-models-in-theory-and-practice
-- ontology: https://www.w3.org/TR/owl-ref/
+- Ontology/taxonomy structure: https://www.w3.org/TR/owl-ref/
+- RDF (Resource Description Framework (RDF) is a framework for expressing information about [resources]): https://www.w3.org/TR/rdf11-primer/#section-data-model
 
 ## **Open education resources:**
 - Teaching tools for university level by the University of Zurich: https://teachingtools.uzh.ch/en/home/?tags=digital-tools
