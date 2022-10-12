@@ -1,6 +1,6 @@
 ## This page is intended as a remainder about events supporting learning in the project and our agile ceremonies.
 
-**Link to the central calendar of deploy project: **
+******Link to the central calendar of deploy project: ******
 https://teamup.com/kskvi3ftxor2u2sjb9
 
 ### Upcoming team meetings:
@@ -12,9 +12,14 @@ Calendar: [deploy(impact) calendar - Wikimedia] (https://teamup.com/c/7xf5cr?dat
 Who: OpenEdu project owner Ilario Valdelli + team E
 Meeting Link: http://meet.google.com/hvd-wynk-dqd
 Goal: confirm the requirements, their priorities and our understanding of the challenges, ask questions.
-To prepare: PPT with our concept of the solution, list of questions.
+**_TO DO: PPT with our concept of the solution, list of questions._**
 
 3. Retrospectives:
+https://github.com/WomenPlusPlus/.github/wiki/Participants#feedback-flow-after-each-teams-retrospective
+`**- TO DO: To decide internally about the time slot. **`
+"Your team will share on slack the retrospective (you can simply share the link of your board) after each sprint
+The deadline will be every Monday at 13:00"
+
 4. Planning:
 
 ### Upcoming common events:
