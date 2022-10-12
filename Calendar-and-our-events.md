@@ -1,6 +1,6 @@
 ## This page is intended as a remainder about events supporting learning in the project and our agile ceremonies.
 
-******Link to the central calendar of deploy project: ******
+### Link to the central calendar of deploy project: 
 https://teamup.com/kskvi3ftxor2u2sjb9
 
 ### Upcoming team meetings:
