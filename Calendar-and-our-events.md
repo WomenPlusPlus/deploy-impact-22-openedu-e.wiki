@@ -5,10 +5,9 @@ https://teamup.com/kskvi3ftxor2u2sjb9
 
 ### Upcoming team meetings:
 1. **Daily calls**, Monday-Friday every week, 8PM. Some days are skipped as per common arrangements during the calls or on the slack channel.
-2. **1st Feedback Session with the PO**, Ilario: Saturday 15th Oct, 12:45 -13:24, 
-https://teamup.com/c/7xf5cr/events/1293183020
-When: Every 2 weeks on Saturday until November 13, 2022, from Saturday, 15 October 12:45 PM - 1:25 PM
-**Calendar:** [deploy(impact) calendar - Wikimedia] (https://teamup.com/c/7xf5cr?date=2022-10-15) Collective sessions>
+2. **1st Feedback Session with the PO**, Ilario: Saturday 15th Oct, 12:45 PM -13:25
+When: Every 2 weeks on Saturday until November 13, 2022
+**Calendar:** [deploy(impact) calendar - https://teamup.com/c/7xf5cr/events/1293183020
 Who: OpenEdu project owner Ilario Valdelli + team E
 **Meeting Link**: http://meet.google.com/hvd-wynk-dqd
 **Goal**: confirm the requirements, their priorities and our understanding of the challenges, ask questions.
