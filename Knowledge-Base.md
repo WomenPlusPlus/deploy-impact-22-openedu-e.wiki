@@ -20,5 +20,6 @@ Here are few hints about the Openedu project dropped here and there by Chris Gwi
 
 - For a low-key type of solution, consider using an existing framework to organize/call content like a RESTful API: https://swagger.io/specification/
 - To add data/content from external sources to the Openedu resources, consider using scrape frameworks like Scrapy: https://scrapy.org/
+- Overview of Knowledge Graphs Databases: https://towardsdatascience.com/a-guide-to-the-knowledge-graphs-bfb5c40272f1
 
-Previous links shared (e.g., access to SQL OpenEdu dump): https://histre.com/public/collections/7likaryb/deploy-impact-22/
+*Previous links shared (e.g., access to SQL OpenEdu dump): https://histre.com/public/collections/7likaryb/deploy-impact-22/
