@@ -27,3 +27,37 @@ Here are few hints about the Openedu project dropped here and there by Chris Gwi
 - A Survey on Knowledge Graphs: Representation, Acquisition and Applications, a research article: https://arxiv.org/pdf/2002.00388.pdf
 
 *Previous links shared (e.g., access to SQL OpenEdu dump): https://histre.com/public/collections/7likaryb/deploy-impact-22/
+
+## **Ontology development: concepts and practice**
+### What is an ontology?
+- Ontologies are semantic data models that define the types of things that exist in our domain and the properties that can be used to describe them. Ontologies are generalized data models, meaning that they only model general types of things that share certain properties, but don’t include information about specific individuals in our domain. For example, instead of describing your dog, Spot, and all of his individual characteristics, an ontology should focus on the general concept of dogs, trying to capture characteristics that most/many dogs might have. Doing this allows us to reuse the ontology to describe additional dogs in the future. Source: https://enterprise-knowledge.com/whats-the-difference-between-an-ontology-and-a-knowledge-graph/
+
+There are **three main components to an ontology**, which are usually described as follows:
+- **Classes**: the distinct types of things that exist in our data.
+- **Relationships**: properties that connect two classes.
+- **Properties/attributes**: properties that describe an individual class. 
+
+An example of an ontology is as follows:
+
+![image](https://user-images.githubusercontent.com/65501196/195635712-9bc1198c-5126-4064-bd93-2a3d235a4e2e.png)
+
+
+- Ontologies are usually built using semantic web technologies such as RDF, RDFS, SKOS, OWL (Web Ontology Language). See more details here: https://stackoverflow.com/questions/1740341/what-is-the-difference-between-rdf-and-owl#:~:text=RDF%20is%20also%20a%20vocabulary,more%20detailed%20descriptions%20of%20resources. 
+
+- Ontologies are often referred also as vocabularies. https://stackoverflow.com/questions/20200270/ontology-vs-vocabulary
+
+- A useful beginner guide to help us design our ontology: https://protege.stanford.edu/publications/ontology_development/ontology101.pdf
+
+### Technical resources to develop ontologies
+
+- **Python libraries to build ontologies**: https://github.com/semantalytics/awesome-semantic-web#python
+  - Most interesting libraries I checked so far:
+    - OntoPilot: https://github.com/stuckyb/ontopilot/wiki
+    - kglab: https://github.com/DerwenAI/kglab/ see also their tutorial here: https://derwen.ai/docs/kgl/tutorial/
+
+- **Repositories of existing ontologies/vocabulary frameworks:** https://github.com/semantalytics/awesome-semantic-web#ontologies
+
+- **Tools for ontology development different from Python** : https://github.com/semantalytics/awesome-semantic-web#ontology-development
+
+## Data retrieval from projects listed on OpenEdu
+- WikiData apparently has an API that we can use to get some data: https://github.com/dahlia/wikidata
