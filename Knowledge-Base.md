@@ -44,7 +44,7 @@ An example of an ontology is as follows:
 
 - Ontologies are usually built using semantic web technologies such as RDF, RDFS, SKOS, OWL (Web Ontology Language). See more details here: https://stackoverflow.com/questions/1740341/what-is-the-difference-between-rdf-and-owl#:~:text=RDF%20is%20also%20a%20vocabulary,more%20detailed%20descriptions%20of%20resources. 
 
-- Ontologies are often referred also as vocabularies. https://stackoverflow.com/questions/20200270/ontology-vs-vocabulary
+- Ontologies are often referred also as vocabularies: https://stackoverflow.com/questions/20200270/ontology-vs-vocabulary
 
 - A useful beginner guide to help us design our ontology: https://protege.stanford.edu/publications/ontology_development/ontology101.pdf
 
