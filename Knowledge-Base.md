@@ -21,11 +21,7 @@ Here are few hints about the Openedu project dropped here and there by Chris Gwi
 
 - For a low-key type of solution, consider using an existing framework to organize/call content like a RESTful API: https://swagger.io/specification/
 - To add data/content from external sources to the Openedu resources, consider using scrape frameworks like Scrapy: https://scrapy.org/
-- **Knowledge Graphs Databases**: 
-- overview of such solutions: https://towardsdatascience.com/a-guide-to-the-knowledge-graphs-bfb5c40272f1
-- Knowledge Graph Application in Education: a Literature Review: https://czasopisma.uni.lodz.pl/foe/article/view/3801/5195 
-- A Survey on Knowledge Graphs: Representation, Acquisition and Applications, a research article: https://arxiv.org/pdf/2002.00388.pdf
-
+- **Knowledge Graphs Databases**
 *Previous links shared (e.g., access to SQL OpenEdu dump): https://histre.com/public/collections/7likaryb/deploy-impact-22/
 
 ## **Ontology development: concepts and practice**
