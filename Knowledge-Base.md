@@ -55,7 +55,7 @@ An example of an ontology is as follows:
     - **OntoPilot**: https://github.com/stuckyb/ontopilot/wiki
     - **kglab**: https://github.com/DerwenAI/kglab/ see also their tutorial here: https://derwen.ai/docs/kgl/tutorial/
 
-- **Repositories of existing ontologies/vocabulary frameworks:** https://github.com/semantalytics/awesome-semantic-web#ontologies
+- **Website storing ontologies/vocabulary templates:** https://github.com/semantalytics/awesome-semantic-web#ontologies
 
 - **Tools for ontology development different from Python** : https://github.com/semantalytics/awesome-semantic-web#ontology-development
 
