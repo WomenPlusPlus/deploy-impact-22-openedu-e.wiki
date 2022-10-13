@@ -50,7 +50,10 @@ An example of an ontology is as follows:
 
 ### Technical resources to develop ontologies
 
-- **Python libraries to build ontologies**: https://github.com/semantalytics/awesome-semantic-web#python
+- **Python libraries to build ontologies**:
+  - https://github.com/semantalytics/awesome-semantic-web#python
+  - https://github.com/pysemtec/semantic-python-overview
+
   - Most interesting libraries I checked so far:
     - **OntoPilot**: https://github.com/stuckyb/ontopilot/wiki
     - **kglab**: https://github.com/DerwenAI/kglab/ see also their tutorial here: https://derwen.ai/docs/kgl/tutorial/
