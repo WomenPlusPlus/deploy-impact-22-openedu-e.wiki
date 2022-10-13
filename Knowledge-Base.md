@@ -66,3 +66,23 @@ An example of an ontology is as follows:
  
 ## Data retrieval from projects listed on OpenEdu
 - WikiData apparently has an API that we can use to get some data: https://github.com/dahlia/wikidata
+
+
+## Knowledge Graphs:
+A Knowledge Graph is a knowledge base that:
+1)replicates the model of information flow in an organisation,
+2)stores complex structured and unstructured knowledge,
+3)is presented in the form of entities and relations between them,
+4)covers a multitude of topical domains,
+5)acquires and integrates knowledge,
+6)and enables interrelation of arbitrary entities.
+
+- overview of such solutions: https://towardsdatascience.com/a-guide-to-the-knowledge-graphs-bfb5c40272f1
+- A Survey on Knowledge Graphs: Representation, Acquisition and Applications, a research article: https://arxiv.org/pdf/2002.00388.pdf
+- Knowledge Graph Application in Education: a Literature Review: https://czasopisma.uni.lodz.pl/foe/article/view/3801/5195 
+
+When developing an actual Knowledge Graph for practical purposes, the following procedure can be considered:
+1. Vocabulary for the whole Graph should be formed on the basis of existing vocabularies and (if necessary) some specific terms should be added.
+2. A draft structure of RDF sets (triplets) should be built –in order to obtain a clear picture of all the entities and their relations in a Graph. 
+3. Knowledge Schema, containing all the triplets, should be constructed (similar to the one in Figure1). It will serve as the basis for the future KG.
+4. The Knowledge Graph should be developed with the help of an information system and presented, for instance, as an application or a web‑page. 
