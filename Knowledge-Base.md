@@ -58,6 +58,8 @@ An example of an ontology is as follows:
 - **Websites storing ontologies/vocabulary templates:** https://github.com/semantalytics/awesome-semantic-web#ontologies
 
 - **Tools for ontology development different from Python** : https://github.com/semantalytics/awesome-semantic-web#ontology-development
-
+- https://cmap.ihmc.us/cmaptools/ - free resource to create knowledge resources map
+- https://schema.org/docs/documents.html - A collaborative community maintaining structured data on the Internet and offers schemas of vocabulary
+ 
 ## Data retrieval from projects listed on OpenEdu
 - WikiData apparently has an API that we can use to get some data: https://github.com/dahlia/wikidata
