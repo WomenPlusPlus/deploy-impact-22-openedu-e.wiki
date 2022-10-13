@@ -80,5 +80,7 @@ A Knowledge Graph is a knowledge base that:
 When developing an actual Knowledge Graph for practical purposes, the following procedure can be considered:
 1. Vocabulary for the whole Graph should be formed on the basis of existing vocabularies and (if necessary) some specific terms should be added.
 2. A draft structure of RDF sets (triplets) should be built –in order to obtain a clear picture of all the entities and their relations in a Graph. 
-3. Knowledge Schema, containing all the triplets, should be constructed (similar to the one in Figure1). It will serve as the basis for the future KG.
+3. Knowledge Schema, containing all the triplets, should be constructed. It will serve as the basis for the future KG:
+![image](https://user-images.githubusercontent.com/37207832/195662646-8a613738-b709-4650-b04b-d18805f0c25a.png)
+
 4. The Knowledge Graph should be developed with the help of an information system and presented, for instance, as an application or a web‑page. 
