@@ -9,6 +9,8 @@ _This page lists pages/articles/spaces where we all can learn more about a speci
 - RDF (Resource Description Framework (RDF) is a framework for expressing information about [resources]): https://www.w3.org/TR/rdf11-primer/#section-data-model
 
 ## **Open education resources:**
+- OpenLearn (has a very good and user friendly structure): 
+https://www.open.edu/openlearn/
 - Teaching tools for university level by the University of Zurich: https://teachingtools.uzh.ch/en/home/?tags=digital-tools
 - British Council Free Online material for teaching the English language: https://www.teachingenglish.org.uk/training
 - OER commons website; a public digital library of open educational resources (referenced on openedu): https://www.oercommons.org/
