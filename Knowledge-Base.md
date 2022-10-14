@@ -16,6 +16,8 @@ https://www.open.edu/openlearn/
 - OER commons website; a public digital library of open educational resources (referenced on openedu): https://www.oercommons.org/
 - Lesson Plans for teachers from Wikipedia Education Collab: https://docs.google.com/document/d/1AD_XCsum0icCFrnOHa6Zucb_ZeMK99cuukT9Zon_ISc/edit
 - Materials from Wikipedia Education Program: https://outreach.wikimedia.org/wiki/Education/Archive/Materials_for_Teaching ; https://outreach.wikimedia.org/wiki/Wikimedia:Starting_an_education_program
+- KlasCement;This platform shares learning resource provided by teachers. The material are for or all ages and subjects.https://www.klascement.net/
+- CodeWeek; EU Code Week provides resource to support coding learning. https://codeweek.eu/resources/
 
 
 ## **Hints on Openedu solution provided by Chris**
