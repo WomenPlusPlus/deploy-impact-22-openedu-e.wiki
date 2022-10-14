@@ -10,7 +10,7 @@ _This page lists initial resources and docs for learning more about the project.
 2) Task Board (github): https://github.com/orgs/WomenPlusPlus/projects/8/views/1
 
 ## **Recordings from the meetings:**
-1) 1 st meeting with the POs about the requiremnts, 3.10.2022: https://drive.google.com/drive/folders/1qHcnia222_9gShCA2p1TLndpQqf7xkT0?usp=sharing
+1) 1 st meeting with the POs about the requiremnts, 3.10.2022: https://drive.google.com/file/d/1JYxNb3Zo-dVCTI15i8MqhcxX5XE03N2E/view?usp=sharing
 2) Tools Walkthrough (Slack, GitHub & Miro) and Q&A before the opening, 7.10.2022: https://drive.google.com/file/d/1SIjBsg3V8BGefk2sG7F8Zi4GYATHXPUm/view?usp=sharing
 3) Opening ceremony, 8.10.2022: https://drive.google.com/drive/folders/1VJlPHq7B9u-w2IC-2DfaBdwVYh3RxQqj?usp=sharing
 4) Our 1st planning, 8.10.2022: https://drive.google.com/drive/folders/1HhZWWt-zQvaWVL7sh0HpvAy12Foknp7J?usp=sharing
