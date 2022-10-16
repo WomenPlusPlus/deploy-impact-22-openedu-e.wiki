@@ -21,6 +21,7 @@ The deadline will be every Monday at 13:00"
 1st Retro; 15.10.2022 took place at 13:35-14:30, saved in team's Miro board.
 
 **4. Planning:**
+2nd Sprint: Monday, 17 Oct, 8PM. 
 
 ### Upcoming common events:
 ![image](https://user-images.githubusercontent.com/37207832/195450173-f7a061cd-61eb-4f49-94cf-d6b613cedc17.png)
