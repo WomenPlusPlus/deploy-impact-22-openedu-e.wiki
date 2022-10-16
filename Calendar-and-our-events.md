@@ -18,6 +18,7 @@ https://github.com/WomenPlusPlus/.github/wiki/Participants#feedback-flow-after-e
 `**- TO DO: To decide internally about the time slot. **`
 "Your team will share on slack the retrospective (you can simply share the link of your board) after each sprint
 The deadline will be every Monday at 13:00"
+1st Retro; 15.10.2022 took place at 13:35-14:30, saved in team's Miro board.
 
 **4. Planning:**
 
