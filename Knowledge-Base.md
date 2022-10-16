@@ -18,6 +18,7 @@ https://www.open.edu/openlearn/
 - Materials from Wikipedia Education Program: https://outreach.wikimedia.org/wiki/Education/Archive/Materials_for_Teaching ; https://outreach.wikimedia.org/wiki/Wikimedia:Starting_an_education_program
 - KlasCement;This platform shares learning resource provided by teachers. The material are for or all ages and subjects.https://www.klascement.net/
 - CodeWeek; EU Code Week provides resource to support coding learning. https://codeweek.eu/resources/
+- EU platform with nice search options: https://www.commonspaces.eu/oers/search/
 
 
 ## **Hints on Openedu solution provided by Chris**
