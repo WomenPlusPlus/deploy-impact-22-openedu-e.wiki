@@ -52,6 +52,9 @@ An example of an ontology is as follows:
 
 ### Technical resources to develop ontologies
 
+- **Library of ontology templates** (most available in OWL format):
+https://ontohub.org/ontologies
+
 - **Python libraries to build ontologies**:
   - https://github.com/semantalytics/awesome-semantic-web#python
   - https://github.com/pysemtec/semantic-python-overview
