@@ -25,6 +25,7 @@ The deadline will be every Monday at 13:00"
 
 ### Upcoming common events:
 ![image](https://user-images.githubusercontent.com/37207832/195450173-f7a061cd-61eb-4f49-94cf-d6b613cedc17.png)
+----
+Thu. 3. Nov. 2022, 7:00 PM - 8:00 PM, Azure deployment session
 ![image](https://user-images.githubusercontent.com/37207832/195451410-ed173046-a173-4743-ab8b-028074b6d466.png)
 
-Thu. 3. Nov. 2022, 7:00 PM - 8:00 PM, Azure deployment session
