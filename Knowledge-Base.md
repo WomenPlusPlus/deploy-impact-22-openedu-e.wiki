@@ -92,3 +92,17 @@ When developing an actual Knowledge Graph for practical purposes, the following 
 3. Knowledge Schema, containing all the triplets, should be constructed. It will serve as the basis for the future KG:
 ![image](https://user-images.githubusercontent.com/37207832/195662646-8a613738-b709-4650-b04b-d18805f0c25a.png)
 4. The Knowledge Graph should be developed with the help of an information system and presented, for instance, as an application or a web‑page. 
+
+
+
+## Notes from Feedback sessions with Ilario:
+- scope of content: Wikimedia projects
+- content filtered already, only ones with CCbySA
+- when deciding what path your project is taking, and choices you are making, justify your choices e.g. why this particular direction
+- questions about duplicates: it is rather about finding similar content, such that a network through knowledge can be made, and easier to connect with people working on similar content
+- the idea is also to know which area wikimedia needs more content on or is weak at currently
+- 18 European skills: these are pre-defined, integrate with description form, will be inputted
+- the ability to solve problem, work in a team, learn language etc. is more important than just certifications
+- filter content in terms of beginner/advanced depending on level of knowledge (instead of e.g. primary/elementary/university levels)
+- news does not need to be in the ontology, it is rather to just know about new content on platform
+- UX part: mainly for the form
