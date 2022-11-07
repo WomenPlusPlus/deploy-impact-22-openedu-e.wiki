@@ -28,4 +28,5 @@ The deadline will be every Monday at 13:00"
 ----
 Thu. 3. Nov. 2022, 7:00 PM - 8:00 PM, Azure deployment session
 ![image](https://user-images.githubusercontent.com/37207832/195451410-ed173046-a173-4743-ab8b-028074b6d466.png)
+![image](https://user-images.githubusercontent.com/37207832/200343585-25db791d-f355-4c7f-b144-bf5b7114d817.png)
 
